@@ -1,4 +1,3 @@
-MVP List
 Welp, is a website for users to share reviews and experiences on restaurants.
 
 ## 1. New account creation, log in, log out, and guest/demo login
