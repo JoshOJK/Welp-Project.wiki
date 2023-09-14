@@ -56,14 +56,55 @@
   * When I'm on the `/restaurants/:id` page:
     * I can view the content of the Restaurant, as well as the associated Reviews, Images, and Menu.
 
-### Updating FauxTweets
+### Updating Restaurants
 
 * As a logged in user, I want to be able to edit the restaurants I own by clicking an Edit button that only appears on the Restaurant page if the logged in user is the owner
-  * When I'm on the `/fauxtweets/:id` page:
+  * When I'm on the `/restaurants/:id` page:
     * I can click "Edit" to make permanent changes to Restaurant I posted.
 
 ### Deleting Restaurants
 
-* As a logged in user, I want to be able to edit the restaurants I own by clicking an Edit button that only appears on the Restaurant page if the logged in user is the owner
-  * When I'm on the `/fauxtweets/:id` page:
+* As a logged in user, I want to be able to delete the restaurants I own by clicking a delete button that only appears on the Restaurant page if the logged in user is the owner
+  * When I'm on the `/restaurants/:id` page:
     * I can click "Delete" to permanently delete a Restaurant I own.
+
+
+### Create Reviews
+
+* As a logged in user, I want to be able to create new reviews for individual restaurants.
+  * When I'm on the `/restaurant/:id` page:
+    * I can create a new review for the restaurant.
+
+### Viewing Reviews
+
+* As a logged in _or_ logged out user, I want to be able to view reviews on selected restaurants.
+  * When I'm on the `/restaurants/:id` page:
+    * I can view the most recent reviews.
+
+### Updating Reviews
+
+* As a logged in user, I want to be able to edit the my reviews I own by clicking an Edit button that only appears on the review if the logged in user is the owner
+  * When I'm on the `/restaurants/:id` page:
+    * I can click "Edit" to make permanent changes to the review that I posted.
+
+### Deleting Reviews
+
+* As a logged in user, I want to be able to delete the reviews I own by clicking a delete button that only appears on the Restaurant page if the logged in user is the owner of the review.
+  * When I'm on the `/restaurants/:id` page:
+    * I can click "Delete" to permanently delete a Review I own.
+
+### Creating Menus
+
+* As a logged in restaurant owner I am able to create a menu 
+  * When I'm on the '/restaurants/:id' page: 
+    * I can click the create menu button and publish a menu for my restaurant
+
+### Viewing Menus
+
+* As a logged in _or_ logged out user I can view the full menu of any restaurant on Welp.
+  * When I'm on the '/restaurants/:id' page: 
+    * I can view the restaurants full menu
+
+
+
+
