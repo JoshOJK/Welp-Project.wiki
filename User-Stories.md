@@ -45,6 +45,7 @@
 * As a logged in user, I want to be able to create new restaurants.
   * When I'm on the `/new-restaurant` page:
     * I can create a new restaurant.
+    * When creating a restaurant there will be an option to upload a photo with the creation of the restaurant.
 
 ### Viewing Restaurants
 
@@ -74,6 +75,8 @@
 * As a logged in user, I want to be able to create new reviews for individual restaurants.
   * When I'm on the `/restaurant/:id` page:
     * I can create a new review for the restaurant.
+    * When creating a review there will be an option to upload a photo with the creation of the review.
+
 
 ### Viewing Reviews
 
@@ -104,6 +107,26 @@
 * As a logged in _or_ logged out user I can view the full menu of any restaurant on Welp.
   * When I'm on the '/restaurants/:id' page: 
     * I can view the restaurants full menu
+
+### Creating Images 
+
+* A logged in user when viewing a restaurant will have an upload photo button to create unique images for the restaurant.
+  * When I'm on the 'restaurants/:id' page:
+    * There will be an 'upload photo' button for all logged-in users.
+
+### Viewing Images
+
+* Any user when viewing a restaurant can see all 'Welper's' uploaded photos of the restaurant.
+  * When I'm on the 'restaurants/:id' page:  
+   * There will be a 'view all' button for the restaurants' page for viewers to browse all the photos. 
+
+
+  
+
+
+
+
+
 
 
 
