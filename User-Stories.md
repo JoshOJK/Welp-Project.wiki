@@ -43,7 +43,7 @@
 ### Create Restaurants
 
 * As a logged in user, I want to be able to create new restaurants.
-  * When I'm on the `/new-restaurant` page:
+  * When I'm on the `/restaurants/new` page:
     * I can create a new restaurant.
     * When creating a restaurant there will be an option to upload a photo with the creation of the restaurant.
 
