@@ -51,7 +51,7 @@
 
 * As a logged in _or_ logged out user, I want to be able to view searched restaurants.
   * When I'm on the `/restaurants` page:
-    * I can view the ten most relevant restaurants to the selected location.
+    * I can view the ten randomly selected restaurants registered in our website.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific Restaurant and its associated Reviews, Images, and Menu.
   * When I'm on the `/restaurants/:id` page:
