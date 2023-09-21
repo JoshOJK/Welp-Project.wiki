@@ -73,7 +73,7 @@
 ### Create Reviews
 
 * As a logged in user, I want to be able to create new reviews for individual restaurants.
-  * When I'm on the `/restaurant/:id` page:
+  * When I'm on the `/restaurant/:id/reviews` page:
     * I can create a new review for the restaurant.
     * When creating a review there will be an option to upload a photo with the creation of the review.
 
@@ -81,13 +81,13 @@
 ### Viewing Reviews
 
 * As a logged in _or_ logged out user, I want to be able to view reviews on selected restaurants.
-  * When I'm on the `/restaurants/:id` page:
+  * When I'm on the `/restaurants/:id/reviews` page:
     * I can view the most recent reviews.
 
 ### Updating Reviews
 
 * As a logged in user, I want to be able to edit the my reviews I own by clicking an Edit button that only appears on the review if the logged in user is the owner
-  * When I'm on the `/restaurants/:id` page:
+  * When I'm on the `/restaurants/:id/reviews` page:
     * I can click "Edit" to make permanent changes to the review that I posted.
 
 ### Deleting Reviews
