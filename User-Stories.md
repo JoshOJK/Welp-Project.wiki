@@ -96,23 +96,13 @@
   * When I'm on the `/restaurants/:id` page:
     * I can click "Delete" to permanently delete a Review I own.
 
-### Creating Menus
-
-* As a logged in restaurant owner I am able to create a menu 
-  * When I'm on the '/restaurants/:id' page: 
-    * I can click the create menu button and publish a menu for my restaurant
-
-### Viewing Menus
-
-* As a logged in _or_ logged out user I can view the full menu of any restaurant on Welp.
-  * When I'm on the '/restaurants/:id' page: 
-    * I can view the restaurants full menu
 
 ### Creating Images 
 
 * A logged in user when viewing a restaurant will have an upload photo button to create unique images for the restaurant.
   * When I'm on the 'restaurants/:id' page:
-    * There will be an 'upload photo' button for all logged-in users.
+    * There will be a prompt under the review creation menu for all logged-in users to upload for the review.
+    * As a logged in user and Restaurant owner, the user will be able to upload images to their restaurant.
 
 ### Viewing Images
 
