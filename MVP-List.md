@@ -20,7 +20,4 @@ Welp, is a website for users to share reviews and experiences on restaurants.
 ## 4. Images
 * Logged in users can add images for reviewed restaurants.
 * Logged in users can remove their own images from posted reviews.
-
-## 5. Menu
-* Restaurant owners can create a menu page for their restaurant
-* All users have access to the restaurants' menu
+* Logged in users can add images for restaurants they own/create.
