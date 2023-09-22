@@ -110,6 +110,10 @@
   * When I'm on the 'restaurants/:id' page:  
    * There will be a 'view all' button for the restaurants' page for viewers to browse all the photos. 
 
+### Searching/Filtering
+
+* Any user
+
 
   
 
