@@ -114,8 +114,8 @@
 
 * Any user when viewing Welp's homepage will have the option to use the search bar.
   * When I'm on the homepage:
-   * Users can search by name, category, and or price.
-   * Users can view the results of their search.
+   * I can search by name, category, and or price.
+   * I can view the results of their search.
 
 
   
